@@ -1,0 +1,152 @@
+[
+  {
+    "question": "Who is regarded as the father of Nigeria's nationalism?",
+    "options": ["Nnamdi Azikiwe", "Obafemi Awolowo", "Ahmadu Bello", "Herbert Macaulay"],
+    "answer": "D"
+  },
+  {
+    "question": "Which arm of government makes laws?",
+    "options": ["Executive", "Legislative", "Judiciary", "Civil Service"],
+    "answer": "B"
+  },
+  {
+    "question": "How many states are there in Nigeria?",
+    "options": ["30", "32", "36", "38"],
+    "answer": "C"
+  },
+  {
+    "question": "What year did Nigeria gain independence?",
+    "options": ["1957", "1960", "1963", "1970"],
+    "answer": "B"
+  },
+  {
+    "question": "What is the supreme law of Nigeria?",
+    "options": ["Acts of Parliament", "The Constitution", "Judicial Rulings", "Military Decree"],
+    "answer": "B"
+  },
+  {
+    "question": "Which color in the Nigerian flag stands for agriculture?",
+    "options": ["White", "Green", "Black", "Red"],
+    "answer": "B"
+  },
+  {
+    "question": "What is the civic duty of citizens during elections?",
+    "options": ["Paying taxes", "Voting", "Obeying laws", "Joining the army"],
+    "answer": "B"
+  },
+  {
+    "question": "In what year was the current Nigerian constitution enacted?",
+    "options": ["1979", "1989", "1993", "1999"],
+    "answer": "D"
+  },
+  {
+    "question": "Which arm of government interprets the law?",
+    "options": ["Executive", "Legislative", "Judiciary", "Police"],
+    "answer": "C"
+  },
+  {
+    "question": "Which national symbol represents Nigeria’s unity?",
+    "options": ["National Anthem", "Coat of Arms", "National Flag", "National Currency"],
+    "answer": "B"
+  },
+  {
+    "question": "Who was Nigeria’s first executive president?",
+    "options": ["Nnamdi Azikiwe", "Olusegun Obasanjo", "Shehu Shagari", "Goodluck Jonathan"],
+    "answer": "C"
+  },
+  {
+    "question": "What is the main duty of the Executive arm of government?",
+    "options": ["Interpret laws", "Make laws", "Implement laws", "Elect leaders"],
+    "answer": "C"
+  },
+  {
+    "question": "Which body is responsible for conducting elections in Nigeria?",
+    "options": ["EFCC", "INEC", "NLC", "NNPC"],
+    "answer": "B"
+  },
+  {
+    "question": "Who composes the Nigerian National Assembly?",
+    "options": ["Senate and House of Representatives", "Governors and Ministers", "Local Chairmen and Councilors", "President and Vice President"],
+    "answer": "A"
+  },
+  {
+    "question": "Which of the following is a civic responsibility?",
+    "options": ["Stealing", "Voting", "Bribery", "Tribalism"],
+    "answer": "B"
+  },
+  {
+    "question": "What does the white color in the Nigerian flag represent?",
+    "options": ["Unity", "Peace", "Agriculture", "Strength"],
+    "answer": "B"
+  },
+  {
+    "question": "Which of these is NOT a fundamental human right?",
+    "options": ["Right to Life", "Right to Fair Hearing", "Right to Steal", "Right to Freedom of Expression"],
+    "answer": "C"
+  },
+  {
+    "question": "Which Nigerian leader handed over power to a civilian government in 1979?",
+    "options": ["Yakubu Gowon", "Olusegun Obasanjo", "Murtala Mohammed", "Ibrahim Babangida"],
+    "answer": "B"
+  },
+  {
+    "question": "Which of these is a symbol of national identity?",
+    "options": ["School Uniform", "National Anthem", "Private Logo", "Company Seal"],
+    "answer": "B"
+  },
+  {
+    "question": "How many local governments are in Nigeria?",
+    "options": ["744", "774", "784", "804"],
+    "answer": "B"
+  },
+  {
+    "question": "Which government system allows citizens to elect their leaders?",
+    "options": ["Monarchy", "Democracy", "Military", "Oligarchy"],
+    "answer": "B"
+  },
+  {
+    "question": "What is the tenure of a Nigerian president?",
+    "options": ["3 years", "4 years", "5 years", "6 years"],
+    "answer": "B"
+  },
+  {
+    "question": "Which of these agencies fights against corruption in Nigeria?",
+    "options": ["INEC", "FRSC", "EFCC", "NCC"],
+    "answer": "C"
+  },
+  {
+    "question": "What is the symbol of authority of the judiciary?",
+    "options": ["Coat of Arms", "Mace", "Gavel", "Flag"],
+    "answer": "C"
+  },
+  {
+    "question": "Which tier of government is closest to the people?",
+    "options": ["Federal", "State", "Local", "Regional"],
+    "answer": "C"
+  },
+  {
+    "question": "What do we call the highest law-making body in Nigeria?",
+    "options": ["National Assembly", "Supreme Court", "Executive Council", "Judicial Service Commission"],
+    "answer": "A"
+  },
+  {
+    "question": "Which Nigerian anthem line says 'the labours of our heroes past shall never be in vain'?",
+    "options": ["Arise O Compatriots", "Oh God of Creation", "To Serve Our Fatherland", "Peace and Unity"],
+    "answer": "A"
+  },
+  {
+    "question": "What is the minimum voting age in Nigeria?",
+    "options": ["15 years", "16 years", "18 years", "21 years"],
+    "answer": "C"
+  },
+  {
+    "question": "What system of government does Nigeria practice?",
+    "options": ["Presidential", "Parliamentary", "Monarchy", "Confederal"],
+    "answer": "A"
+  },
+  {
+    "question": "Who is the head of the Executive arm of government in Nigeria?",
+    "options": ["Senate President", "Chief Justice", "The President", "The Speaker"],
+    "answer": "C"
+  }
+]
